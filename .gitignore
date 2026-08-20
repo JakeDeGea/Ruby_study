@@ -1,0 +1,28 @@
+# Dependências instaladas localmente
+.bundle/
+vendor/bundle/
+
+# Arquivos temporários e logs
+*.log
+/tmp/
+/cache/
+
+# Artefatos Ruby
+auto_gem.lock
+*.gem
+.yardoc/
+_yardoc/
+
+# Cobertura de testes
+coverage/
+
+# Variáveis de ambiente e arquivos locais
+.env
+.env.*
+!.env.example
+
+# Configurações de editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
